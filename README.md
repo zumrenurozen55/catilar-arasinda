@@ -97,7 +97,7 @@ Oyun gün batımında başlıyor. Alain ilerledikçe hava kararıyor, fırtına 
 | Oyun tasarımı, karakter tasarımları ve çizimleri | Zümrenur Özen | Tüm hakları saklıdır, izinsiz kullanılamaz |
 | Arka planlar, çatı eşyaları, hikâye görselleri, bazı hareket kareleri | Yapay zekâ ile üretildi | Bu oyun için hazırlandı |
 | Müzikler ve yeni ses efektleri | Yapay zekâ yardımıyla kodla üretildi | Bu oyun için hazırlandı |
-| [Platformer 2D Starter Kit](LICENSE-STARTER-KIT.txt) | Games2Play Studios, Leon Oscar Kidando | MIT |
+| [Platformer 2D Starter Kit](docs/lisanslar/starter-kit-mit.txt) | Games2Play Studios, Leon Oscar Kidando | MIT |
 | Kalp ve karo görselleri | [Kenney](https://kenney.nl) | CC0 |
 | Hasar, bölüm sonu ve diken sesleri | Başlangıç projesiyle geldi | MIT |
 | [Oswald](Assets/Fonts/Oswald_OFL.txt) yazı tipi | The Oswald Project Authors | SIL OFL 1.1 |
