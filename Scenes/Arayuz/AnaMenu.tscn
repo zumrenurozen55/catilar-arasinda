@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Scripts/AnaMenu.gd" id="1"]
+[ext_resource type="Texture2D" path="res://Assets/Hikaye/hikaye_1_gun_batimi.webp" id="2"]
+
+[sub_resource type="Gradient" id="g"]
+colors = PackedColorArray(0.06, 0.02, 0.08, 0.8, 0.06, 0.02, 0.08, 0)
+
+[sub_resource type="GradientTexture2D" id="gt"]
+gradient = SubResource("g")
+fill_to = Vector2(0.62, 0)
+
+[node name="AnaMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Resim" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Golge" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = SubResource("gt")
+expand_mode = 1

@@ -1,0 +1,303 @@
+[gd_scene format=3 uid="uid://w7m6tehvvy3g"]
+
+[ext_resource type="Script" path="res://Scripts/HamleliOyuncu.gd" id="1_qt7d6"]
+[ext_resource type="Texture2D" uid="uid://dxp77wq60c2rr" path="res://Assets/Textures/CloudTexture.png" id="3_8vxmb"]
+[ext_resource type="Texture2D" path="res://Assets/Spritesheet/Karakter/alain_sheet.png" id="8_hareket"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_walk0"]
+atlas = ExtResource("8_hareket")
+region = Rect2(0, 220, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_walk1"]
+atlas = ExtResource("8_hareket")
+region = Rect2(1800, 0, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_walk2"]
+atlas = ExtResource("8_hareket")
+region = Rect2(1600, 0, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_walk3"]
+atlas = ExtResource("8_hareket")
+region = Rect2(1400, 0, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_walk4"]
+atlas = ExtResource("8_hareket")
+region = Rect2(1200, 0, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_walk5"]
+atlas = ExtResource("8_hareket")
+region = Rect2(1000, 0, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_walk6"]
+atlas = ExtResource("8_hareket")
+region = Rect2(800, 0, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_walk7"]
+atlas = ExtResource("8_hareket")
+region = Rect2(600, 0, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h0"]
+atlas = ExtResource("8_hareket")
+region = Rect2(200, 220, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h1"]
+atlas = ExtResource("8_hareket")
+region = Rect2(400, 220, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h2"]
+atlas = ExtResource("8_hareket")
+region = Rect2(600, 220, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h3"]
+atlas = ExtResource("8_hareket")
+region = Rect2(800, 220, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h4"]
+atlas = ExtResource("8_hareket")
+region = Rect2(1000, 220, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h5"]
+atlas = ExtResource("8_hareket")
+region = Rect2(1200, 220, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h6"]
+atlas = ExtResource("8_hareket")
+region = Rect2(1400, 220, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h7"]
+atlas = ExtResource("8_hareket")
+region = Rect2(1800, 220, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h8"]
+atlas = ExtResource("8_hareket")
+region = Rect2(0, 440, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h9"]
+atlas = ExtResource("8_hareket")
+region = Rect2(200, 440, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h10"]
+atlas = ExtResource("8_hareket")
+region = Rect2(1600, 220, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h11"]
+atlas = ExtResource("8_hareket")
+region = Rect2(400, 440, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_idle"]
+atlas = ExtResource("8_hareket")
+region = Rect2(0, 0, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jst"]
+atlas = ExtResource("8_hareket")
+region = Rect2(200, 0, 200, 220)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jump"]
+atlas = ExtResource("8_hareket")
+region = Rect2(400, 0, 200, 220)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4nss6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jst")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jump")
+}],
+"loop": 0,
+"name": &"Jump",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_walk7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_walk6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_walk5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_walk4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_walk3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_walk2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_walk1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_walk0")
+}],
+"loop": 1,
+"name": &"Walk",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h2")
+}],
+"loop": false,
+"name": &"Egil",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h0")
+}],
+"loop": true,
+"name": &"EgilYuru",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h10")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h6")
+}],
+"loop": false,
+"name": &"KapiyaUzan",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h9")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h9")
+}],
+"loop": false,
+"name": &"KapiAc",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h6")
+}],
+"loop": false,
+"name": &"Saldiri",
+"speed": 12.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n4sts"]
+radius = 17.0
+height = 108.0
+
+[sub_resource type="Curve" id="Curve_m2jh0"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.246032, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_3gc37"]
+offsets = PackedFloat32Array(0.25, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tvbjh"]
+size = Vector2(36, 94)
+
+[node name="Player" type="CharacterBody2D" unique_id=1666089557 groups=["Player"]]
+script = ExtResource("1_qt7d6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=875635081]
+position = Vector2(0, -54)
+scale = Vector2(0.56, 0.56)
+sprite_frames = SubResource("SpriteFrames_4nss6")
+animation = &"Walk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1032075365]
+position = Vector2(0, -54)
+shape = SubResource("CapsuleShape2D_n4sts")
+
+[node name="ParticleTrails" type="CPUParticles2D" parent="." unique_id=1408999086]
+position = Vector2(2.08165e-12, -6)
+emitting = false
+amount = 20
+texture = ExtResource("3_8vxmb")
+lifetime = 0.4
+speed_scale = 0.8
+emission_shape = 1
+emission_sphere_radius = 5.0
+direction = Vector2(0, 0)
+gravity = Vector2(0, 0)
+damping_min = 1.0
+damping_max = 1.0
+scale_amount_min = 0.2
+scale_amount_max = 0.6
+scale_amount_curve = SubResource("Curve_m2jh0")
+color_ramp = SubResource("Gradient_3gc37")
+
+[node name="DeathParticles" type="CPUParticles2D" parent="." unique_id=1681063298]
+position = Vector2(2.08165e-12, -33)
+emitting = false
+amount = 20
+lifetime = 0.6
+one_shot = true
+speed_scale = 1.2
+explosiveness = 1.0
+lifetime_randomness = 0.4
+emission_shape = 2
+emission_sphere_radius = 50.0
+direction = Vector2(0, 0)
+gravity = Vector2(0, 0)
+damping_min = 1.0
+damping_max = 1.0
+scale_amount_min = 15.0
+scale_amount_max = 30.0
+scale_amount_curve = SubResource("Curve_m2jh0")
+color_ramp = SubResource("Gradient_3gc37")
+
+[node name="Collision" type="Area2D" parent="." unique_id=873008292]
+position = Vector2(2.08165e-12, -48)
+collision_mask = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision" unique_id=1753716535]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_tvbjh")
+
+[connection signal="body_entered" from="Collision" to="." method="_on_collision_body_entered"]

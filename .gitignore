@@ -1,0 +1,13 @@
+# Godot önbelleği
+.godot/
+.import/
+
+# Dışa aktarma
+export_presets.cfg
+build/
+*.exe
+*.pck
+
+# İşletim sistemi
+Thumbs.db
+.DS_Store
