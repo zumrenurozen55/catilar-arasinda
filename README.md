@@ -4,9 +4,9 @@
 
 Alain eve gitmek istiyor. Sokaklar kalabalık, o da çatılardan gidiyor. Yolda tuzaklar, bekçiler ve en sonda Bekçi Şefi var.
 
-**Tür:** 2D aksiyon platform | **Platform:** Windows | **Motor:** Godot 4.7 | **Dil:** Türkçe
+**Tür:** 2D aksiyon platform | **Platform:** Tarayıcı, Windows | **Motor:** Godot 4.7 | **Dil:** Türkçe
 
-**[Oyunu itch.io'dan indir](https://zumrenur-ozen.itch.io/catilar-arasinda)**
+**[Oyunu itch.io'da oyna ya da indir](https://zumrenur-ozen.itch.io/catilar-arasinda)**
 
 ## Proje Hakkında
 
@@ -65,7 +65,9 @@ Oyun gün batımında başlıyor. Alain ilerledikçe hava kararıyor, fırtına 
 
 **Oynamak için**
 
-1. Oyunun Windows sürümünü [itch.io sayfasından](https://zumrenur-ozen.itch.io/catilar-arasinda) indir.
+Tarayıcıda oynamak için [itch.io sayfasında](https://zumrenur-ozen.itch.io/catilar-arasinda) **Run game** düğmesine basmak yeterli. Windows'ta çalıştırmak için:
+
+1. Oyunun Windows sürümünü aynı sayfadan indir.
 2. Zip dosyasını bir klasöre çıkar.
 3. `CatilarArasinda.exe` dosyasını aç.
 

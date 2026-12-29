@@ -17,7 +17,20 @@ extends Node2D
 var siddet : float = 0.0
 var rng := RandomNumberGenerator.new()
 
+# tarayıcıda çarpma hesabı çok ağır, orada damlalar sadece yağar
+func _web_icin_hafiflet():
+	var m := damlalar.process_material as ParticleProcessMaterial
+	m.sub_emitter_mode = ParticleProcessMaterial.SUB_EMITTER_DISABLED
+	m.collision_mode = ParticleProcessMaterial.COLLISION_DISABLED
+	damlalar.sub_emitter = NodePath()
+	for p in [damlalar, uzak_damlalar]:
+		p.preprocess = 0.0
+	damlalar.amount = 420
+	uzak_damlalar.amount = 500
+
 func _ready():
+	if OS.has_feature("web"):
+		_web_icin_hafiflet()
 	rng.randomize()
 	_siddet_ayarla(0.0)
 	simsek.modulate.a = 0.0

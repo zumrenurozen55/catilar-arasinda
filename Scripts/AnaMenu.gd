@@ -116,7 +116,8 @@ func _ana_sayfa():
 	_dugme_ekle(v, "Bölüm seç", _bolum_sayfasi).disabled = kayit.get("en_ileri", 0) < 1
 	_dugme_ekle(v, "Kontroller ve ses", _kontrol_sayfasi)
 	_dugme_ekle(v, "Krediler", _kredi_sayfasi)
-	_dugme_ekle(v, "Çıkış", func(): get_tree().quit())
+	if not OS.has_feature("web"):
+		_dugme_ekle(v, "Çıkış", func(): get_tree().quit())
 	ilk.grab_focus()
 
 func _alt_sayfa(baslik : String) -> VBoxContainer:
